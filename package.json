@@ -1,0 +1,33 @@
+{
+  "name": "qwen-code-cli-wrapper",
+  "version": "1.0.0",
+  "description": "A CLI wrapper that provides an OpenAI API compatible interface for Qwen Code",
+  "main": "index.js",
+  "bin": {
+    "qwen-code-api": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "qwen",
+    "openai",
+    "api",
+    "cli",
+    "ai",
+    "code-completion"
+  ],
+  "author": "Assistant",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "commander": "^11.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
